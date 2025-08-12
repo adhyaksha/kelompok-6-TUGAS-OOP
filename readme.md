@@ -1,0 +1,8 @@
+<h1>KELOMPOK 6 XI PPLG2</h1>
+<ul>
+    <li>"ADHYAKHSA PRATAMA ANGGORO"</li>
+    <li>"DEWANGGA ZIDANE</li>
+    <li>"AHMAD KAUTSAR ARBI KHOLIS"</li>
+    <li>"FAHRI ALIVIAN RAHMAN"</li>
+    <li>"BAGUS NUSWANTORO"</li>
+</ul>
